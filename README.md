@@ -6,7 +6,7 @@ Frontend: https://task-management-system-lahari-production-74da.up.railway.app
 Backend API: https://task-management-system-lahari-production.up.railway.app
 
 ## GitHub Repository
-https://github.com/Lahari0812/task-management-system-lahari
+https://github.com/srikarvarma14/task-management-system.git
 
 ## Project Description
 A full-stack Task Management System built using the MERN stack. Users can create projects, manage tasks, assign work, track progress, and monitor performance through a dashboard.
@@ -46,7 +46,7 @@ A full-stack Task Management System built using the MERN stack. Users can create
 ## Installation
 
 ### Clone repository
-git clone https://github.com/Lahari0812/task-management-system-lahari.git
+git clone https://github.com/srikarvarma14/task-management-system.git
 
 ### Backend setup
 cd backend
@@ -72,4 +72,4 @@ TaskFlow-Pro
 README.md
 
 ## Author
-Lahari0812
+Srikar varma
